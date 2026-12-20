@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
     author: "Justice for Her",
     profile: "https://daterape.justiceforher.workers.dev/about",
     ogImage: "default-og.jpg",
-    lang: "zh-CN",
+    lang: "en",
     timezone: "Asia/Shanghai",
     dir: "ltr",
   },
